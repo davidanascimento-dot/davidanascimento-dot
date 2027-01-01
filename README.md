@@ -1,7 +1,22 @@
 # 👋 Olá, sou o **David Nascimento**
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Desenvolvedor+Fullstack;Especialista+TypeScript+%26+Kotlin;Android+%7C+Web+%7C+Performance;Apaixonado+por+c%C3%B3digo+limpo%2C+r%C3%A1pido+e+offline-first" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Desenvolvedor+Fullstack;Especialista+TypeScript+%26+Kotlin;Android+%7C+Web+%7C+Performance;Apaixonado+por+c%C3%B3digo+limpo%2C+r%C3%A1pido+e+offline-first;Conecte-se+no+LinkedIn+%F0%9F%91%87" alt="Typing SVG" />
+</div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/david-nascimento-7ba85b255" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&label=Conecte-se+comigo" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/davidanascimento-dot" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&label=Follow" alt="GitHub Follow" />
+  </a>
+  <a href="mailto:david@nascimento.dev">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&label=Contato" alt="Email" />
+  </a>
+  <a href="https://tomato-three-flame.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/MangaHub_Live-3B82F6?style=for-the-badge&logo=vercel&logoColor=white&label=Demo" alt="MangaHub Demo" />
+  </a>
 </div>
 
 ---
@@ -12,6 +27,7 @@
 const david = {
   nome: "David Nascimento",
   github: "davidanascimento-dot",
+  linkedin: "david-nascimento-7ba85b255",
   stack: {
     frontend: ["TypeScript", "React 19", "TanStack Start", "TanStack Router", "TanStack Query", "Tailwind CSS v4"],
     mobile: ["Kotlin", "Jetpack Compose", "Android SDK", "WebView", "Capacitor", "ML Kit"],
@@ -51,6 +67,14 @@ const david = {
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=davidanascimento-dot&theme=tokyo-night&bg_color=0D1117&hide_border=true&area=true&color=3B82F6&point=FFFFFF&line=3B82F6&cache_seconds=86400" alt="Activity Graph" />
+</div>
+
+---
+
+## 🐍 Contribution Snake Animation
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/davidanascimento-dot/davidanascimento-dot/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
 </div>
 
 ---
@@ -105,13 +129,14 @@ const david = {
   <table>
     <tr>
       <td align="center" width="50%">
-        <img src="https://tomato-three-flame.vercel.app/logo_reverse.jpeg" width="120" height="120" alt="MangaHub Logo" style="border-radius: 20px; box-shadow: 0 8px 32px rgba(59,130,246,0.3);" />
+        <img src="https://tomato-three-flame.vercel.app/logo_reverse.jpeg" width="140" height="140" alt="MangaHub Logo" style="border-radius: 24px; box-shadow: 0 12px 40px rgba(59,130,246,0.4); transition: transform 0.3s ease;" />
       </td>
       <td align="center" width="50%">
         <img src="https://img.shields.io/badge/Status-Production-brightgreen?style=for-the-badge&logo=vercel" alt="Status" />
         <img src="https://img.shields.io/badge/Deploy-Vercel-black?style=for-the-badge&logo=vercel" alt="Vercel" />
         <img src="https://img.shields.io/badge/APK-Capacitor-119EFF?style=for-the-badge&logo=capacitor" alt="Capacitor" />
         <img src="https://img.shields.io/badge/PWA-Ready-5A0FC8?style=for-the-badge&logo=pwa" alt="PWA" />
+        <img src="https://img.shields.io/badge/Offline_First-✅-success?style=for-the-badge&logo=cache" alt="Offline First" />
       </td>
     </tr>
   </table>
@@ -127,7 +152,10 @@ const david = {
 - 🌙 **Tema escuro nativo** + sincronização de favoritos/progresso
 - 🔄 **Offline-first** — funciona sem internet após primeira visita
 
-**🔗 Links:** [🌐 Produção](https://tomato-three-flame.vercel.app) · [📱 APK](https://github.com/davidanascimento-dot/TomatoAPK) · [💻 Código](https://github.com/davidanascimento-dot/site_anime)
+**🔗 Links:** 
+[🌐 Produção](https://tomato-three-flame.vercel.app) · 
+[📱 APK](https://github.com/davidanascimento-dot/TomatoAPK) · 
+[💻 Código](https://github.com/davidanascimento-dot/site_anime)
 
 ---
 
@@ -223,20 +251,34 @@ mangahub/
 
 ---
 
+## 🎨 Animações & Extras
+
+<div align="center">
+  
+### 🎮 WakaTime (Tempo de código)
+![WakaTime](https://github-readme-stats.vercel.app/api/wakatime?username=davidanascimento-dot&theme=tokyonight&cache_seconds=86400)
+
+### 🎵 Spotify Now Playing
+![Spotify](https://spotify-github-profile.vercel.app/api/view?uid=31wv6y7r5m8v9n2b1c4d&theme=tokyonight&cache_seconds=300)
+
+</div>
+
+---
+
 ## 📫 Onde me encontrar
 
 <div align="center">
-  <a href="https://github.com/davidanascimento-dot">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://www.linkedin.com/in/david-nascimento-7ba85b255" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&label=David+Nascimento" alt="LinkedIn" />
   </a>
-  <a href="https://www.linkedin.com/in/davidanascimento-dot/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://github.com/davidanascimento-dot" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&label=Follow" alt="GitHub Follow" />
   </a>
   <a href="mailto:david@nascimento.dev">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&label=Contato" alt="Email" />
   </a>
-  <a href="https://tomato-three-flame.vercel.app">
-    <img src="https://img.shields.io/badge/MangaHub_Live-3B82F6?style=for-the-badge&logo=vercel&logoColor=white" />
+  <a href="https://tomato-three-flame.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/MangaHub_Live-3B82F6?style=for-the-badge&logo=vercel&logoColor=white&label=Demo" alt="MangaHub Demo" />
   </a>
 </div>
 
@@ -253,11 +295,12 @@ mangahub/
     <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-stats</a>, 
     <a href="https://github.com/ryo-ma/github-profile-trophy">github-profile-trophy</a>, 
     <a href="https://github.com/Ashutosh00710/github-readme-activity-graph">github-readme-activity-graph</a>,
-    <a href="https://mermaid.js.org">Mermaid</a></sub>
+    <a href="https://mermaid.js.org">Mermaid</a>,
+    <a href="https://wakatime.com">WakaTime</a></sub>
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=100&section=footer&animation=twinkling&fontAlignY=35" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&animation=twinkling&fontAlignY=35&fontSize=20" alt="Footer" />
 </div>
